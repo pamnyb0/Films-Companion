@@ -2,6 +2,8 @@
 
 *A more personal cinema experience for Jellyfin.*
 
+![Films, customised Jellyfin sign-in screen](docs/images/login.jpg)
+
 ![Films, my customised Jellyfin cinema catalogue](docs/images/library.jpg)
 
 *My personal Films catalogue that inspired this plugin.*
