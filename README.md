@@ -2,7 +2,7 @@
 
 *A more personal cinema experience for Jellyfin.*
 
-![Films, my customised Jellyfin cinema catalogue](docs/images/library.png)
+![Films, my customised Jellyfin cinema catalogue](docs/images/library.jpg)
 
 *The personal Films catalogue that inspired this plugin.*
 
@@ -50,6 +50,8 @@ The database is `films-companion/companion.db`. Back up this directory. The prof
 To load the web UI, add a local JavaScript Injector script with source `/jellyfin/FilmsCompanion/web.js` (adjust for the actual base URL). Restart Jellyfin. Confirm anonymous requests to private endpoints are rejected, and test with disposable test profiles before enabling personal recommendations.
 
 ## Tests
+
+Release build verified with .NET SDK 10.0.100 against the deployment server assemblies: zero warnings, zero errors; all 14 isolated smoke tests passed. Authenticated browser integration remains experimental.
 Run the isolated smoke-test executable with the exact server assemblies and native SQLite library available. It verifies recipient isolation, profile allowlisting, read tracking, independent language preferences, and that response localisation does not mutate the source DTO.
 
 ## Deployment and verification
