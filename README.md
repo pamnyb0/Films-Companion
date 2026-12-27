@@ -12,7 +12,7 @@ Films Companion grew out of Films, a privately hosted streaming catalogue integr
 
 As someone with a profound appreciation for classical, international and independent cinema, I wanted to create a digital film library that reflected my own aesthetic and cinematic interests: a place where carefully selected films could be preserved, discovered, revisited and shared with a small circle of invited viewers.
 
-Using Jellyfin as the foundation, I built a remotely hosted streaming environment under my own domain, with a customised cinematic interface inspired by the visual identity of my personal portfolio. Dark colours, elegant typography and immersive artwork became central elements of the experience.
+Using Jellyfin as the foundation, I built a remotely hosted streaming environment under my own domain, with a customised cinematic interface inspired by the visual identity of one of my personal portfolios. Dark colours, elegant typography and immersive artwork became central elements of the experience.
 
 Films is also accessible through [Streamyfin](https://github.com/streamyfin/streamyfin), an independent mobile client for Jellyfin. Extending the viewing experience beyond the browser has involved cross-client compatibility testing, playback diagnostics, and troubleshooting audio and subtitle behaviour.
 
