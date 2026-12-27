@@ -2,6 +2,10 @@
 
 *A more personal cinema experience for Jellyfin.*
 
+![Films, my customised Jellyfin cinema catalogue](docs/images/library.png)
+
+*The personal Films catalogue that inspired this plugin.*
+
 ## The story behind the project
 
 Films Companion grew out of Films, a privately hosted streaming catalogue integrated into my own website.
