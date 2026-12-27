@@ -1,0 +1,9 @@
+{
+  "RecommendationsEnabled": false,
+  "LocalisationEnabled": false,
+  "Profiles": {
+    "00000000-0000-0000-0000-000000000001": "en",
+    "00000000-0000-0000-0000-000000000002": "es"
+  },
+  "TranslationLanguages": ["es", "de", "sv"]
+}

@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Jellyfin.Plugin.FilmsCompanion</AssemblyName>
+    <RootNamespace>FilmsCompanion</RootNamespace>
+    <Version>0.1.0.0</Version>
+    <JellyfinDir Condition="'$(JellyfinDir)' == ''">$(JELLYFIN_DIR)</JellyfinDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <Reference Include="MediaBrowser.Common" HintPath="$(JellyfinDir)/MediaBrowser.Common.dll" Private="false" />
+    <Reference Include="MediaBrowser.Controller" HintPath="$(JellyfinDir)/MediaBrowser.Controller.dll" Private="false" />
+    <Reference Include="MediaBrowser.Model" HintPath="$(JellyfinDir)/MediaBrowser.Model.dll" Private="false" />
+    <Reference Include="Jellyfin.Api" HintPath="$(JellyfinDir)/Jellyfin.Api.dll" Private="false" />
+    <Reference Include="Jellyfin.Data" HintPath="$(JellyfinDir)/Jellyfin.Data.dll" Private="false" />
+    <Reference Include="Jellyfin.Database.Implementations" HintPath="$(JellyfinDir)/Jellyfin.Database.Implementations.dll" Private="false" />
+    <Reference Include="Microsoft.Data.Sqlite" HintPath="$(JellyfinDir)/Microsoft.Data.Sqlite.dll" Private="false" />
+    <EmbeddedResource Include="web/companion.js" />
+    <Compile Remove="tests/**/*.cs" />
+  </ItemGroup>
+  <Target Name="CheckServer" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(JellyfinDir)/MediaBrowser.Controller.dll')" Text="Supply JellyfinDir for the exact Jellyfin server build." />
+  </Target>
+</Project>
