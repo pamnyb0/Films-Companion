@@ -14,6 +14,8 @@ As someone with a profound appreciation for classical, international and indepen
 
 Using Jellyfin as the foundation, I built a remotely hosted streaming environment under my own domain, with a customised cinematic interface inspired by the visual identity of my personal portfolio. Dark colours, elegant typography and immersive artwork became central elements of the experience.
 
+Films is also accessible through [Streamyfin](https://github.com/streamyfin/streamyfin), an independent mobile client for Jellyfin. Extending the viewing experience beyond the browser has involved cross-client compatibility testing, playback diagnostics, and troubleshooting audio and subtitle behaviour.
+
 As the catalogue developed, I wanted viewers to recommend films directly to one another and to experience film descriptions in their preferred language, while preserving individual viewing histories, original audio and subtitle preferences. These requirements led to Films Companion, a modular C#/.NET extension for Jellyfin.
 
 I hope to share this project with the wider Jellyfin community so that others can use, adapt and contribute to it.
