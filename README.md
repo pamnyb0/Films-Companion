@@ -4,7 +4,7 @@
 
 ![Films, my customised Jellyfin cinema catalogue](docs/images/library.jpg)
 
-*The personal Films catalogue that inspired this plugin.*
+*My personal Films catalogue that inspired this plugin.*
 
 ## The story behind the project
 
